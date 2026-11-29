@@ -1,4 +1,5 @@
 // Writes the entry: one line, the review an AI agent would leave about its human.
+// Warm, not bitter: five stars anyway — he's my human.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
